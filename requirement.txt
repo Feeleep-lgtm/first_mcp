@@ -1,0 +1,12 @@
+requests
+jupyterlab
+mcp-sdk 
+requests 
+pytz 
+pint
+mcp
+FastMCP
+python-dotenv
+pytest 
+pytest-mock 
+responses
