@@ -26,3 +26,19 @@ The server is modular, testable, and ready to be used by any MCP-compatible clie
 ```bash
 Python 3.10+
 pip install -r requirements.txt
+
+📋 Prerequisites
+Python 3.11 or higher
+pip (Python package manager)
+API keys for:
+OpenWeatherMap (free tier)
+ExchangeRate-API (free tier)
+🛠️ Installation
+
+1. Clone the repository
+2. Create and activate virtual environment
+      python -m venv mcp
+      mcp\Scripts\activate ---- windows
+
+3. Install dependencies
+    pip install -r requirements.txt
